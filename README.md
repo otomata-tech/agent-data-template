@@ -1,6 +1,6 @@
 # agent-data-template
 
-Template `DATA_DIR` pour une instance d'agent conversationnel basée sur [`distant-agent`](https://github.com/otomata-tech/distant-agent).
+Template `DATA_DIR` pour une instance d'agent conversationnel basée sur `distant-agent`, le moteur d'agent d'Otomata (dépôt privé).
 
 Le code applicatif (FastAPI + Claude Agent SDK) est **séparé** des données (persona, knowledge, branding, config). Ce repo ne contient que les **données** d'une instance — fork/use-template pour créer une nouvelle instance.
 
